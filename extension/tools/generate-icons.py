@@ -23,6 +23,8 @@ import struct
 import zlib
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # Brand colours from apps/web (logo.svg stroke + --color-bg-page).
 MARK = (6, 182, 212)  # #06B6D4
 
