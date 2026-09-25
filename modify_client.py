@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 with open("apps/api/internal/soroban/client.go", "r") as f:
     c = f.read()
 c = c.replace('httpClient: &http.Client{},', 'httpClient: &http.Client{Transport: otelhttp.NewTransport(http.DefaultTransport)},')
